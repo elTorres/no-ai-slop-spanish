@@ -1,9 +1,9 @@
-# Terms
+# Condiciones de uso
 
-No AI Slop is an open-source writing workflow provided under the [MIT License](LICENSE).
+No AI Slop (español) es una herramienta de edición de código abierto, distribuida con la [licencia MIT](LICENSE).
 
-The plugin suggests edits and flags writing patterns. You are responsible for reviewing its output before publishing or relying on it. It does not provide legal, medical, financial, or other professional advice.
+El plugin propone cambios y señala patrones de escritura. Eres responsable de revisar lo que devuelve antes de publicarlo o de basarte en ello. No ofrece asesoramiento jurídico, médico, financiero ni profesional de ningún otro tipo.
 
-The software is provided as-is, without warranties or guarantees. Your use of ChatGPT, Codex, GitHub, or other services is also subject to those services' terms.
+El software se ofrece tal cual, sin garantías. El uso de ChatGPT, Codex, Claude Code, GitHub u otros servicios está sujeto también a las condiciones de esos servicios.
 
-Questions: peter@creatoreconomy.so
+Para cualquier duda, abre una incidencia en https://github.com/elTorres/no-ai-slop-spanish/issues.

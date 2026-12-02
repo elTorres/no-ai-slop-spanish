@@ -1,9 +1,9 @@
-# Privacy
+# Privacidad
 
-No AI Slop is a skills-only plugin. It does not run an external server, require an account, or collect, store, or sell personal data.
+No AI Slop (español) es un plugin que solo contiene skills. No usa ningún servidor externo, no pide cuenta y no recoge, guarda ni vende datos personales.
 
-The text you provide is processed by the ChatGPT or Codex product where you use the plugin. That processing is covered by the privacy terms of that product.
+El texto que le das lo procesa el producto donde usas el plugin, como ChatGPT, Codex o Claude Code. Ese tratamiento se rige por la política de privacidad de ese producto.
 
-Visiting the project website or GitHub repository may create normal web server and analytics logs under those services' policies.
+Visitar el repositorio de GitHub del proyecto puede generar los registros habituales de servidor y analítica, según las políticas de GitHub.
 
-Questions: peter@creatoreconomy.so
+Para cualquier duda, abre una incidencia en https://github.com/elTorres/no-ai-slop-spanish/issues.

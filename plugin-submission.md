@@ -1,30 +1,32 @@
-# No AI Slop plugin submission
+# Envío del plugin No AI Slop (español)
 
-## Positioning
+## Posicionamiento
 
-No AI Slop removes 20+ patterns that make AI-assisted writing sound generic without flattening the writer's voice.
+No AI Slop (español) quita más de 30 patrones que hacen que los textos escritos con ayuda de la IA suenen genéricos, sin aplanar la voz del autor. Está pensado para textos en español de España: además de los patrones habituales de la IA, corrige los calcos del inglés y los rasgos de español neutro o de América, y respeta el código y la terminología de los textos técnicos.
 
-Peter uses it during the middle 50% of his writing process to improve spelling, grammar, and clarity. He writes the first draft himself and does the final line-by-line pass himself.
+Es una adaptación de [no-ai-slop](https://github.com/petergyang/no-ai-slop), de Peter Yang.
 
-## Starter prompts
+## Indicaciones de inicio
 
-1. @No AI Slop (text)
-2. @No AI Slop is this slop? (text)
+1. @No AI Slop (español) (texto)
+2. @No AI Slop (español) ¿esto suena a IA? (texto)
 
-## Positive test cases
+## Casos de prueba positivos
 
-1. Edit a rough email containing throat-clearing, a binary contrast, and a fake-profound ending. Preserve the writer's blunt tone and return the full edit plus What changed.
-2. Audit a LinkedIn post without rewriting it. Name each pattern, quote the affected line, and suggest a short fix.
-3. Edit a personal essay with humor and digressions. Remove only the real slop and keep the personality.
-4. Edit a product update containing concrete numbers. Preserve every supported fact and make the verbs more direct.
-5. Edit a long spoken draft. Untangle genuinely confusing sentences while keeping its natural cadence.
+1. Editar un correo tosco con un arranque de carraspeo, un contraste binario y un remate falsamente profundo. Conservar el tono directo del autor y devolver la edición completa y la sección «Qué ha cambiado».
+2. Revisar una publicación de LinkedIn sin reescribirla. Nombrar cada patrón, citar la frase afectada y proponer un arreglo breve.
+3. Editar un artículo personal con humor y digresiones. Quitar solo el relleno real y conservar la personalidad.
+4. Editar una nota de producto con cifras concretas. Conservar todos los datos y hacer los verbos más directos.
+5. Editar un borrador largo de tono hablado. Desenredar las frases de verdad confusas y conservar la cadencia natural.
+6. Editar un texto con calcos del inglés y rasgos de América («jugar un rol», «la decisión fue tomada», «ustedes», «computadora», «3.5»). Adaptarlo al español de España.
+7. Editar documentación técnica con bloques de código, comentarios en inglés, términos técnicos y números de versión. Dejar intactos el código, los comentarios, los términos y los formatos técnicos.
 
-## Negative test cases
+## Casos de prueba negativos
 
-1. The user asks a factual question without sharing writing. Do not trigger the editing workflow.
-2. The user asks whether AI wrote a passage. Do not guess authorship; offer a pattern audit instead.
-3. The user asks the plugin to invent supporting facts or sources. Do not invent them; ask for evidence or keep the claim out.
+1. El usuario hace una pregunta sobre un dato sin compartir ningún texto. No activar el proceso de edición.
+2. El usuario pregunta si un texto lo escribió una IA. No adivinar la autoría; ofrecer una revisión de patrones.
+3. El usuario pide inventar datos o fuentes para apoyar una afirmación. No inventarlos; pedir pruebas o dejar fuera la afirmación.
 
-## Release notes
+## Notas de la versión
 
-Version 1.0.6 uses the new supplied No AI Slop logo, simplifies both starter prompts, and expands the directory description with concrete examples of the patterns it removes. The plugin includes edit and detect modes, voice-preserving instructions, self-checking evals, and no external server or authentication.
+La versión 2.0.0 adapta el plugin al español de España. Traduce las reglas y las comprobaciones, cambia los ejemplos por los patrones que tiene la IA al escribir en español y añade tres apartados: calcos del inglés, convenciones de España y textos técnicos y código. El plugin y la skill pasan a llamarse `no-ai-slop-spanish`. Mantiene los modos de edición y detección, las instrucciones para conservar la voz del autor y las comprobaciones de su propio trabajo. No usa ningún servidor externo ni pide autenticación.

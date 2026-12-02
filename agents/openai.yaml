@@ -1,4 +1,4 @@
 interface:
-  display_name: "/no-ai-slop"
-  short_description: "Remove AI slop while preserving the writer's personal voice."
-  default_prompt: "Use $no-ai-slop to remove AI patterns from this draft while preserving my personal voice."
+  display_name: "/no-ai-slop-spanish"
+  short_description: "Quita los patrones de IA de un texto en español sin perder la voz del autor."
+  default_prompt: "Usa $no-ai-slop-spanish para quitar los patrones de IA de este borrador sin perder mi voz."

@@ -1,38 +1,39 @@
 {
-  "name": "no-ai-slop",
-  "version": "1.0.6",
-  "description": "Removes 20+ patterns of AI slop from any piece of writing.",
+  "name": "no-ai-slop-spanish",
+  "version": "2.0.0",
+  "description": "Quita de tus textos en español de España más de 30 patrones típicos de la IA.",
   "author": {
-    "name": "Peter Yang",
-    "url": "https://creatoreconomy.so"
+    "name": "Fernando Torres",
+    "url": "https://github.com/elTorres"
   },
-  "homepage": "https://creatoreconomy.so/p/use-my-no-ai-slop-skill-to-remove-20-ai-slop-patterns",
-  "repository": "https://github.com/petergyang/no-ai-slop",
+  "homepage": "https://github.com/elTorres/no-ai-slop-spanish",
+  "repository": "https://github.com/elTorres/no-ai-slop-spanish",
   "license": "MIT",
   "keywords": [
-    "writing",
-    "editing",
-    "voice",
+    "escritura",
+    "edición",
+    "voz",
+    "español",
     "AI slop"
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "No AI Slop",
-    "shortDescription": "Remove 20+ AI slop patterns",
-    "longDescription": "This plugin removes 20+ patterns of AI slop from your writing without flattening your personal voice. Slop patterns that it removes include:\n\nBinary contrasts: “It’s not X. It’s Y.”\n\nThroat-clearing openers: “Here’s the thing,” “Let me be clear”\n\nFaux-insight setups: “What nobody tells you,” “The part everyone misses”\n\nColon reveals: “The best part: it learns.”\n\nFake-profound endings: “The future isn’t coming. It’s already here.”\n\n...and more.\n\nUse it to remove AI slop from your writing or detect named slop patterns in a piece of writing. If you like this plugin, please star it on GitHub: https://github.com/petergyang/no-ai-slop",
-    "developerName": "Peter Yang",
+    "displayName": "No AI Slop (español)",
+    "shortDescription": "Quita más de 30 patrones de IA de tus textos",
+    "longDescription": "Este plugin quita más de 30 patrones de texto generado por IA de lo que escribes en español de España, sin aplanar tu voz. Entre los patrones que quita están estos:\n\nContrastes binarios: «No se trata de X, se trata de Y.»\n\nArranques de carraspeo: «Seamos sinceros», «Vamos a ser claros»\n\nFalsas revelaciones: «Lo que nadie te cuenta», «Lo que la mayoría pasa por alto»\n\nRevelaciones con dos puntos: «Lo mejor: aprende solo.»\n\nRemates falsamente profundos: «El futuro no está por llegar. Ya está aquí.»\n\nCalcos del inglés: «jugar un rol», «la decisión fue tomada», mayúsculas en cada palabra de un título\n\nEspañol que no es de España: «ustedes» en vez de «vosotros», «computadora», «3.5» en vez de «3,5»\n\nEn los textos técnicos respeta el código, sus comentarios y los términos técnicos en inglés.\n\nÚsalo para quitar los patrones de IA de un texto o para detectarlos sin reescribirlo. Es una adaptación de no-ai-slop, de Peter Yang. Código fuente: https://github.com/elTorres/no-ai-slop-spanish",
+    "developerName": "Fernando Torres",
     "category": "Productivity",
     "capabilities": [
-      "Edit",
-      "Detect",
-      "Preserve voice"
+      "Editar",
+      "Detectar",
+      "Conservar la voz"
     ],
-    "websiteURL": "https://creatoreconomy.so/p/use-my-no-ai-slop-skill-to-remove-20-ai-slop-patterns",
-    "privacyPolicyURL": "https://github.com/petergyang/no-ai-slop/blob/main/PRIVACY.md",
-    "termsOfServiceURL": "https://github.com/petergyang/no-ai-slop/blob/main/TERMS.md",
+    "websiteURL": "https://github.com/elTorres/no-ai-slop-spanish",
+    "privacyPolicyURL": "https://github.com/elTorres/no-ai-slop-spanish/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/elTorres/no-ai-slop-spanish/blob/main/TERMS.md",
     "defaultPrompt": [
-      "(text)",
-      "is this slop? (text)"
+      "(texto)",
+      "¿esto suena a IA? (texto)"
     ],
     "brandColor": "#D30800",
     "composerIcon": "./assets/no-ai-slop.png",

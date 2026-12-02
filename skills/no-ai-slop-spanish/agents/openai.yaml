@@ -1,0 +1,4 @@
+interface:
+  display_name: "/no-ai-slop-spanish"
+  short_description: "Quita los patrones de IA de un texto en español sin perder la voz del autor."
+  default_prompt: "Usa $no-ai-slop-spanish para quitar los patrones de IA de este borrador sin perder mi voz."

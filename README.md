@@ -1,91 +1,89 @@
-# No AI Slop
+# No AI Slop (español de España)
 
-Remove 20+ patterns of AI slop from your writing without flattening your personal voice.
+Quita más de 30 patrones de texto generado por IA de lo que escribes en español, sin aplanar tu voz.
 
-https://github.com/user-attachments/assets/f3055450-78eb-4672-880a-88a4fa54bde9
+Es una adaptación al español de España de [no-ai-slop](https://github.com/petergyang/no-ai-slop), de Peter Yang. La original está pensada para textos en inglés. Esta conserva sus principios, cambia los ejemplos por los tics que tiene la IA cuando escribe en español y añade los calcos del inglés, las convenciones de España y reglas para textos técnicos.
 
-## Problem
+## El problema
 
-AI makes it easy to generate clean writing that all sounds the same. Even the best models keep producing lines like:
+Con la IA es fácil generar textos limpios que suenan todos igual. Hasta los mejores modelos siguen escribiendo frases como estas:
 
-- “It’s not X. It’s Y.”
-- “What nobody tells you is…”
-- “The future isn’t coming. It’s already here.”
+- «No se trata de X, se trata de Y.»
+- «Esto es lo que nadie te cuenta…»
+- «El futuro no está por llegar. Ya está aquí.»
 
-When you use AI to edit, it can also smooth away the vocabulary, cadence, humor, and imperfections that make the writing sound like you.
+En español se suman los calcos del inglés («jugar un rol», «la decisión fue tomada», mayúsculas en cada palabra de los títulos) y un español neutro que no suena a España («ustedes», «computadora», «esta mañana terminé»).
 
-## How to install No AI Slop
+Cuando usas la IA para editar, además, puede llevarse por delante el vocabulario, la cadencia, el humor y las imperfecciones que hacen que el texto suene a ti.
 
-The easiest way to install the skill is to paste this into ChatGPT, Claude Code, Codex, or your favorite coding agent:
+## Cómo instalarla
+
+Pega esto en Claude Code, Codex, ChatGPT o tu agente de programación:
 
 ```text
-Install the /no-ai-slop skill globally from https://github.com/petergyang/no-ai-slop
+Instala la skill /no-ai-slop-spanish de forma global desde https://github.com/elTorres/no-ai-slop-spanish
 ```
 
-You can also install it with `npx`:
+También puedes instalarla con `npx`:
 
 ```sh
-npx skills add petergyang/no-ai-slop --skill no-ai-slop --global --yes
+npx skills add elTorres/no-ai-slop-spanish --skill no-ai-slop-spanish --global --yes
 ```
 
-## How to use No AI Slop
+## Cómo usarla
 
-### Edit your writing
+### Editar un texto
 
 ```text
-/no-ai-slop (your writing)
+/no-ai-slop-spanish (tu texto)
 ```
 
-The skill removes the AI slop patterns, preserves your personal voice, and lists what it changed.
+La skill quita los patrones de IA, conserva tu voz y te dice qué ha cambiado.
 
-### Detect slop
+### Detectar patrones
 
 ```text
-/no-ai-slop is this slop? (your writing)
+/no-ai-slop-spanish ¿esto suena a IA? (tu texto)
 ```
 
-The skill quotes every slop pattern it found without guessing whether AI wrote the text.
+La skill cita cada patrón que encuentra sin intentar adivinar si el texto lo escribió una IA.
 
-### Generate slop for fun
+### Generar paja de IA por diversión
 
 ```text
-Draft an AI slop post about (topic)
+Escribe una publicación de LinkedIn llena de paja de IA sobre (tema)
 ```
 
-Use it to generate the most cringe AI slop possible as satire.
+Sirve para generar la paja más vergonzosa posible, en plan sátira.
 
-## The slop that this skill catches
+## Qué detecta
 
-No AI Slop checks for 20+ patterns, including:
+Entre otros patrones:
 
-1. **Binary contrasts.** “It’s not X. It’s Y.”
-2. **Throat-clearing openers.** “Here’s the thing,” “Let me be clear”
-3. **Faux-insight setups.** “What nobody tells you,” “The part everyone misses”
-4. **Colon reveals.** “The best part: it learns.”
-5. **Dramatic fragments.** “That’s it. That’s the whole thing.”
-6. **Superficial analysis.** “highlighting the team’s commitment to innovation”
-7. **Importance puffery.** “marks a pivotal moment,” “a testament to”
-8. **Weasel attribution.** “experts agree,” “studies show”
-9. **Synonym cycling.** “The agent handles your email. The assistant drafts replies.”
-10. **Fake-profound endings.** “The future isn’t coming. It’s already here.”
+1. **Contrastes binarios.** «No es X. Es Y.», «No se trata de X, se trata de Y»
+2. **Arranques de carraspeo.** «Seamos sinceros», «Vamos a ser claros»
+3. **Falsas revelaciones.** «Lo que nadie te cuenta», «Lo que la mayoría pasa por alto»
+4. **Revelaciones con dos puntos.** «Lo mejor: aprende solo.»
+5. **Preguntas que se responde el propio texto.** «¿El resultado? Un 40 % más de ventas.»
+6. **Análisis superficial.** «reafirmando su compromiso con la innovación»
+7. **Importancia inflada.** «supone un hito», «marca un antes y un después»
+8. **Atribuciones vagas.** «los expertos coinciden», «diversos estudios demuestran»
+9. **Rotación de sinónimos.** «El agente gestiona el correo. El asistente redacta respuestas.»
+10. **Remates falsamente profundos.** «Al final, no va de tecnología, va de personas.»
+11. **Calcos del inglés.** Gerundios de posterioridad, pasivas con «ser», posesivos de sobra, falsos amigos, mayúsculas en los títulos
+12. **Español que no es de España.** «Ustedes» en lugar de «vosotros», «terminé» en lugar de «he terminado» para lo reciente, «computadora», «3.5» o «€25»
 
-It also checks the fundamentals: Lead with the point when that helps, use active voice, untangle hard-to-follow sentences, and prefer concrete details over abstractions.
+También revisa lo básico: empezar por la idea cuando conviene, usar la voz activa, desenredar las frases difíciles y preferir los detalles concretos a las abstracciones.
 
-## What’s inside
+En los textos técnicos no toca el código, sus comentarios ni los términos técnicos en inglés.
 
-- [`SKILL.md`](skills/no-ai-slop/SKILL.md) contains the editing rules and workflow.
-- [`eval.md`](skills/no-ai-slop/eval.md) contains the checks the skill runs on its work.
-- [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json) contains the ChatGPT and Codex plugin metadata.
-- [`build_plugin.py`](scripts/build_plugin.py) builds and validates the plugin package.
+## Qué contiene
 
-No AI Slop is also available as a plugin in ChatGPT.
+- [`SKILL.md`](skills/no-ai-slop-spanish/SKILL.md) contiene las reglas de edición y el proceso.
+- [`eval.md`](skills/no-ai-slop-spanish/eval.md) contiene las comprobaciones que la skill pasa a su propio trabajo.
+- [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json) contiene los metadatos del plugin para ChatGPT y Codex.
+- [`build_plugin.py`](scripts/build_plugin.py) genera y valida el paquete del plugin.
 
-## Want more great AI skills?
+## Licencia
 
-Check out [Behind the Craft](https://behindthecraft.com), my personal AI system with over a dozen other quality skills and courses.
-
-Subscribe to my [YouTube channel](https://www.youtube.com/@PeterYangYT?sub_confirmation=1) and [newsletter](https://creatoreconomy.so) for practical AI tutorials and interviews.
-
-## License
-
-MIT
+MIT. © 2026 Fernando Torres. Basada en [no-ai-slop](https://github.com/petergyang/no-ai-slop), © 2026 Peter Yang.
