@@ -3,6 +3,10 @@ name: no-ai-slop-spanish
 description: Edita borradores en español de España para que suenen más humanos, claros y directos sin perder la voz del autor, o detecta patrones de texto generado por IA sin reescribir.
 disable-model-invocation: true
 user-invocable: true
+metadata: 
+  author: Fernando Torres
+  language: es-ES
+  version: 2.0.0
 ---
 
 # No AI slop (español de España)
